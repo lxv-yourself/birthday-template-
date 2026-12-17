@@ -1,0 +1,17 @@
+{
+  "name": "Happy Birthday Keepsake",
+  "short_name": "Birthday Gift",
+  "description": "A bespoke interactive birthday keepsake book made with love.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5efe6",
+  "theme_color": "#b85d6e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
